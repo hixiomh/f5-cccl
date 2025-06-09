@@ -21,7 +21,7 @@ simplejson
 jsonschema==3.0.0
 jsonpatch==1.16
 python-coveralls==2.7.0
-requests==2.20.0
+requests==2.32.4
 asn1crypto==0.24.0
 certifi==2018.11.29
 chardet==3.0.4
