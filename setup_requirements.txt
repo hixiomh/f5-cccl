@@ -5,7 +5,7 @@ ipaddress==1.0.17
 netaddr==0.7.19
 PyJWT==1.4.0
 PyYAML==5.4
-requests==2.20.0
+requests==2.32.4
 simplejson==3.10.0
 jsonpatch==1.16
 jsonpointer==2.0
